@@ -15,7 +15,6 @@
 # pip install python-dotenv : install .env
 # pip install sqlalchemy: Install SQLAchemy ORM in project:
 # pip freeze > requirements.txt : create dependencies file
-# pip install psycopg2-binary :  install postgress connection
 # openssl rand -hex 32 : generate a secret key
 # brew list : check if sqllite installed for mac
 # brew install sqlite : install if not already installed
@@ -46,6 +45,7 @@ uvicorn main:app --reload
 # 2|Learn FastAPI|Because it's awesome|5|0|1
 
 # PostgreSQL 
+## pip install psycopg2-binary :  install postgress connection
 ## https://www.pgadmin.org/download/pgadmin-4-macos/
 # Commands:
 ## sudo mkdir -p /etc/paths.d &&
